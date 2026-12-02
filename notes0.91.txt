@@ -23,6 +23,10 @@ Enabled determines whether or not a Variant is shown in your menu, even if you d
 - Fixed issues with dummies and reaper timer kill credit
 - Fixed tags now hopefully
 - Fixed being able to bypass unstability nuke with the massive teleporters
+- Fixed the smart ai being more sluggish than intended
+- Fixed starting walkspeed
+
+# CHANGES
 - Nerfed Holo-Armor regeneration (5hp/0.1s > 5hp/0.5s)
 - Reduced purchasing cooldown for everything except oven
 - Capped Holo-Glove max health to 8000
@@ -30,12 +34,6 @@ Enabled determines whether or not a Variant is shown in your menu, even if you d
 - Holo-Car can now only be used by the owner and no longer collides with other players
 - Holo-Car no longer has collision with water and now ejects the player upward when falling
 - Holo-Car now deals collision damage
-- Fixed the smart ai being more sluggish than intended
-- Fixed starting walkspeed
-
-# CHANGES
-- Rescripted the entirety of Holo-Glove
-- Holo-Car can now only
 
 
 # REMOVED
