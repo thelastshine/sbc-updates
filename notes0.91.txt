@@ -1,41 +1,41 @@
 # ADDITIONS
-- Added 3 other checks for Variants: Obtainable, Enabled and Special
+* Added 3 other checks for Variants: Obtainable, Enabled and Special
 Special is for Variant's that have a difference that is not visual, such as Enigmania's AUs
 Obtainable determines whether or not a Variant can be awarded, giving a visual that says unobtainable on the Variant menu if it's not.
 Enabled determines whether or not a Variant is shown in your menu, even if you do have it. (I will make this trigger the base glove  as the type of variant thats selected when you have a disabled variant equipped, but later.
-- New "Show Timer" setting, shows the Reaper: Pure Darkness timer again
+* New "Show Timer" setting, shows the Reaper: Pure Darkness timer again
 
 # FIXES
-- Fixed Anti not working with buffs setting
-- Fixed every non-main lobby requirement sign being at the wrong Y level
-- Fixed random crate at destruction being unanchored
-- Rewrote Divinus
-- Fixed 410 orb randomly despawning and permanently debuffing you
-- Fixed 410's power gain breaking when stealing a large amount of kills at 0
-- Fixed L:C bridge and clock visibility script
-- Fixed Reaper: Pure Darkness BALKAN and POST NUKE BALKAN auras dying
-- Hopefully water has been optimized.
-- Fixed the Stasis effect
-- Fixed the holo-sword math formula doing crazy dmg
-- Fixed holo-glove obstruction check
-- Fixed badge checks hitting rate limits
-- Fixed Blue Screen being affected by ping 
-- Fixed issues with dummies and reaper timer kill credit
-- Fixed tags now hopefully
-- Fixed being able to bypass unstability nuke with the massive teleporters
-- Fixed the smart ai being more sluggish than intended
-- Fixed starting walkspeed
+* Fixed Anti not working with buffs setting
+* Fixed every non-main lobby requirement sign being at the wrong Y level
+* Fixed random crate at destruction being unanchored
+* Rewrote Divinus
+* Fixed 410 orb randomly despawning and permanently debuffing you
+* Fixed 410's power gain breaking when stealing a large amount of kills at 0
+* Fixed L:C bridge and clock visibility script
+* Fixed Reaper: Pure Darkness BALKAN and POST NUKE BALKAN auras dying
+* Hopefully water has been optimized.
+* Fixed the Stasis effect
+* Fixed the holo-sword math formula doing crazy dmg
+* Fixed holo-glove obstruction check
+* Fixed badge checks hitting rate limits
+* Fixed Blue Screen being affected by ping 
+* Fixed issues with dummies and reaper timer kill credit
+* Fixed tags now hopefully
+* Fixed being able to bypass unstability nuke with the massive teleporters
+* Fixed the smart ai being more sluggish than intended
+* Fixed starting walkspeed
 
 # CHANGES
-- Nerfed Holo-Armor regeneration (5hp/0.1s > 5hp/0.5s)
-- Reduced purchasing cooldown for everything except oven
-- Capped Holo-Glove max health to 8000
-- Nerfed Holo-Edge swing damage (10% > 3%)
-- Holo-Car can now only be used by the owner and no longer collides with other players
-- Holo-Car no longer has collision with water and now ejects the player upward when falling
-- Holo-Car now deals collision damage
+* Holo-Glove:
+* * Nerfed Holo-Armor regeneration (5hp/0.1s changed to 5hp/0.5s)
+* * Reduced purchasing cooldown for everything except oven
+* * Capped Holo-Glove max health to 8000
+* * Nerfed Holo-Edge swing damage (10% reduced to 3%)
+* * Holo-Car can now only be used by the owner and no longer collides with other players
+* * Holo-Car no longer has collision with water and now ejects the player upward when falling
+* * Holo-Car now deals collision damage
 
 
 # REMOVED
-- Removed "Clipped Wings" from Celestial Scourge's requirements 
-
+* Removed "Clipped Wings" from Celestial Scourge's requirements
