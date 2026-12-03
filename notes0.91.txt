@@ -39,6 +39,9 @@ Enabled determines whether or not a Variant is shown in your menu, even if you d
 * * Holo-Glove now actually gets immunities or something
 * * Holo-Car no longer has collision with water and now ejects the player upward when falling
 * * Holo-Car now deals collision damage
+* Unstability:
+* * Buffed Silence's walkspeed (6 > 23.5) 
 
 # REMOVED
 * Removed "Clipped Wings" from Celestial Scourge's requirements
+* Removed "Phase" ability from Silence.
