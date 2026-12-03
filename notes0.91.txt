@@ -9,7 +9,7 @@ Enabled determines whether or not a Variant is shown in your menu, even if you d
 * Tags gradients/color now show up in your leaderboard 
 
 # FIXES
-* Fixed Anti not working with buffs setting
+* Fixed (mostly) everything that uses buffs
 * Fixed every non-main lobby requirement sign being at the wrong Y level
 * Fixed random crate at destruction being unanchored
 * Rewrote Divinus
