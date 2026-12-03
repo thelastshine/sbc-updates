@@ -6,6 +6,7 @@ Obtainable determines whether or not a Variant can be awarded, giving a visual t
 Enabled determines whether or not a Variant is shown in your menu, even if you do have it. (I will make this trigger the base glove  as the type of variant thats selected when you have a disabled variant equipped, but later.
 * New "Show Timer" setting, shows the Reaper: Pure Darkness timer again
 * KBR and Powercap now show up in hiddenstats
+* Tags gradients/color now show up in your leaderboard 
 
 # FIXES
 * Fixed Anti not working with buffs setting
