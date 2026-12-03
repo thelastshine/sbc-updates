@@ -1,9 +1,11 @@
+# Random late update! 
 # ADDITIONS
 * Added 3 other checks for Variants: Obtainable, Enabled and Special
 Special is for Variant's that have a difference that is not visual, such as Enigmania's AUs
 Obtainable determines whether or not a Variant can be awarded, giving a visual that says unobtainable on the Variant menu if it's not.
 Enabled determines whether or not a Variant is shown in your menu, even if you do have it. (I will make this trigger the base glove  as the type of variant thats selected when you have a disabled variant equipped, but later.
 * New "Show Timer" setting, shows the Reaper: Pure Darkness timer again
+* KBR and Powercap now show up in hiddenstats
 
 # FIXES
 * Fixed Anti not working with buffs setting
@@ -33,9 +35,9 @@ Enabled determines whether or not a Variant is shown in your menu, even if you d
 * * Capped Holo-Glove max health to 8000
 * * Nerfed Holo-Edge swing damage (10% reduced to 3%)
 * * Holo-Car can now only be used by the owner and no longer collides with other players
+* * Holo-Glove now actually gets immunities or something
 * * Holo-Car no longer has collision with water and now ejects the player upward when falling
 * * Holo-Car now deals collision damage
-
 
 # REMOVED
 * Removed "Clipped Wings" from Celestial Scourge's requirements
