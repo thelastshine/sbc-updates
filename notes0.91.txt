@@ -30,7 +30,7 @@ Enabled determines whether or not a Variant is shown in your menu, even if you d
 * Fixed starting walkspeed
 
 # CHANGES
-* Holo-Glove:
+* **Holo-Glove**:
 * * Nerfed Holo-Armor regeneration (5hp/0.1s changed to 5hp/0.5s)
 * * Reduced purchasing cooldown for everything except oven
 * * Capped Holo-Glove max health to 8000
@@ -39,7 +39,7 @@ Enabled determines whether or not a Variant is shown in your menu, even if you d
 * * Holo-Glove now actually gets immunities or something
 * * Holo-Car no longer has collision with water and now ejects the player upward when falling
 * * Holo-Car now deals collision damage
-* Unstability:
+* **Unstability**:
 * * Buffed Silence's walkspeed (6 > 23.5) 
 
 # REMOVED
