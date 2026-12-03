@@ -1,4 +1,4 @@
-# Random late update! 
+# Chat compliance update yay!
 # ADDITIONS
 * Added 3 other checks for Variants: Obtainable, Enabled and Special
 Special is for Variant's that have a difference that is not visual, such as Enigmania's AUs
